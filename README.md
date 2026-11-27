@@ -100,7 +100,7 @@ to machine-learning pipelines and data-driven products.
 
 ### Let's connect and build something meaningful.
 
-[LinkedIn](https://in.linkedin.com/in/amaljoji) · [GitHub](https://github.com/amal-joji) · [Portfolio repository](https://github.com/amal-joji/amal-portfolio)
+[LinkedIn](https://in.linkedin.com/in/amaljoji) · [GitHub](https://github.com/amal-joji) · [Portfolio](https://amal-joji.vercel.app)
 
 <sub>Thanks for stopping by! ⭐ Feel free to explore my repositories.</sub>
 
