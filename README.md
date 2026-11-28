@@ -9,7 +9,7 @@ to machine-learning pipelines and data-driven products.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amal%20Joji-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/amaljoji)
 [![GitHub](https://img.shields.io/badge/GitHub-amal--joji-181717?style=for-the-badge&logo=github)](https://github.com/amal-joji)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Source%20Code-6C5CE7?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/amal-joji/amal-portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Source%20Code-6C5CE7?style=for-the-badge&logo=vercel&logoColor=white)](https://amal-joji.vercel.app)
 
 </div>
 
