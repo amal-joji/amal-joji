@@ -85,14 +85,9 @@ to machine-learning pipelines and data-driven products.
 
 ## GitHub at a glance
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=amal-joji&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Amal's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amal-joji&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=amal-joji&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-
-</div>
+<!-- GITHUB_STATS:START -->
+_Stats will populate automatically on the next GitHub Actions run._
+<!-- GITHUB_STATS:END -->
 
 ---
 
