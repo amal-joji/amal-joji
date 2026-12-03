@@ -86,7 +86,17 @@ to machine-learning pipelines and data-driven products.
 ## GitHub at a glance
 
 <!-- GITHUB_STATS:START -->
-_Stats will populate automatically on the next GitHub Actions run._
+| Metric | Value |
+| :--- | :--- |
+| Contributions (last year) | **108** |
+| Current Streak | **6 days** (Nov 27 – Dec 02) |
+| Longest Streak (last year) | **6 days** (Nov 27 – Dec 02) |
+| Commits · PRs · Issues | **82** · **3** · **1** |
+| Public Stars Earned | **1** |
+
+**Top Languages:** **Jupyter Notebook** `34.9%` · **TypeScript** `31.8%` · **JavaScript** `15.0%` · **Python** `8.7%` · **HTML** `6.0%`
+
+<sub>Auto-updated via GitHub Actions · Last synced: 2026-12-03 16:21 UTC</sub>
 <!-- GITHUB_STATS:END -->
 
 ---
