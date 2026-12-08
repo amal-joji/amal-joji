@@ -88,15 +88,15 @@ to machine-learning pipelines and data-driven products.
 <!-- GITHUB_STATS:START -->
 | Metric | Value |
 | :--- | :--- |
-| Contributions (last year) | **123** |
-| Current Streak | **11 days** (Nov 27 – Dec 07) |
-| Longest Streak (last year) | **11 days** (Nov 27 – Dec 07) |
-| Commits · PRs · Issues | **93** · **3** · **1** |
+| Contributions (last year) | **127** |
+| Current Streak | **12 days** (Nov 27 – Dec 08) |
+| Longest Streak (last year) | **12 days** (Nov 27 – Dec 08) |
+| Commits · PRs · Issues | **95** · **3** · **1** |
 | Public Stars Earned | **1** |
 
-**Top Languages:** **Jupyter Notebook** `34.9%` · **TypeScript** `31.8%` · **JavaScript** `15.0%` · **Python** `8.7%` · **HTML** `6.0%`
+**Top Languages:** **Jupyter Notebook** `30.3%` · **TypeScript** `27.6%` · **Python** `20.8%` · **JavaScript** `13.0%` · **HTML** `5.2%`
 
-<sub>Auto-updated via GitHub Actions · Last synced: 2026-12-08 06:00 UTC</sub>
+<sub>Auto-updated via GitHub Actions · Last synced: 2026-12-08 17:57 UTC</sub>
 <!-- GITHUB_STATS:END -->
 
 ---
